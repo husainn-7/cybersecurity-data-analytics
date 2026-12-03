@@ -1,0 +1,4 @@
+Source,Records,Earliest_Date,Latest_Date,Unique_Countries,Unique_WebServers,Missing_Ransom,Missing_DownTime,Missing_Loss,Flagged_Records
+part1,211911,1998-01-02,2015-09-01,239,161,159818,0,33592,0
+part2,199991,2020-01-01,2025-11-01,10,5,1,0,3868,3869
+part3,180356,2020-01-01,2025-11-01,10,5,2832,2886,7607,7450

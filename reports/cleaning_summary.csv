@@ -1,0 +1,4 @@
+Dataset,Original_Rows,Cleaned_Rows,Removed_Rows,Missing_Date,Missing_Ransom,Missing_DownTime,Missing_Loss,Extreme_DownTime,Extreme_Loss
+part1,212093,211911,182,0,159818,0,33592,0,0
+part2,199991,199991,0,0,1,0,3868,0,0
+part3,180681,180356,325,0,2832,2886,7607,351,263

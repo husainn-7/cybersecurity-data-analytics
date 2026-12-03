@@ -1,0 +1,4 @@
+Source,Records,Median_Ransom,Median_DownTime,Median_Loss,Q1_DownTime,Q3_DownTime,Flagged_Records
+part1,211911,1543,32,1625,20,43,0
+part2,199991,7.37,5,17789.43,3,6,3869
+part3,180356,7.41,4,16125.98,3,5,7450

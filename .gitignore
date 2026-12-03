@@ -1,0 +1,19 @@
+# R environment
+.Rhistory
+.RData
+.Ruserdata
+.Rproj.user/
+
+# Original and processed datasets
+data/raw/
+data/processed/
+
+# Reports containing individual incident information
+reports/potential_duplicate_groups.csv
+reports/categorical_value_audit.csv
+
+# Temporary files
+*.tmp
+*.zip
+.DS_Store
+Thumbs.db
